@@ -1,0 +1,5 @@
+node_modules/
+.pylibs/
+.foundry/
+*.log
+.env
