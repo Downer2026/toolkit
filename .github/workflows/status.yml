@@ -18,6 +18,7 @@ jobs:
           git config user.email "downer2026@163.com"
           git checkout -B status
           cp status-site/index.html index.html
-          git add status.json index.html
+          echo 'status.dtribe.cn' > CNAME
+          git add status.json index.html CNAME
           git commit -m "status: $(date -u +%FT%TZ)" || exit 0
           git push -f origin status
