@@ -1,0 +1,24 @@
+name: status-check
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: probe
+        run: bash scripts/check_status.sh > status.json
+      - name: publish to status branch
+        run: |
+          git config user.name "dtar-bot"
+          git config user.email "downer2026@163.com"
+          git checkout -B status
+          cp status.json status.json
+          cp status-site/index.html index.html
+          git add status.json index.html
+          git commit -m "status: $(date -u +%FT%TZ)" || exit 0
+          git push -f origin status
