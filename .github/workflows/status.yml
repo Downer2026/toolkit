@@ -17,7 +17,6 @@ jobs:
           git config user.name "dtar-bot"
           git config user.email "downer2026@163.com"
           git checkout -B status
-          cp status.json status.json
           cp status-site/index.html index.html
           git add status.json index.html
           git commit -m "status: $(date -u +%FT%TZ)" || exit 0
