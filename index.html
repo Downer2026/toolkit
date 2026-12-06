@@ -1,0 +1,16 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dtar 状态页</title>
+<style>body{font-family:system-ui;max-width:640px;margin:40px auto;padding:0 16px;line-height:1.7;background:#fffdf9;color:#1a1a1a}
+.ok{color:#1a7f37}.bad{color:#cf222e}li{margin:8px 0}small{color:#888}</style></head>
+<body><h1>Dtar 状态页</h1>
+<p>每 30 分钟由 GitHub Actions 探测一次，结果写在 <code>status.json</code>。</p>
+<ul id="list"><li>加载中…</li></ul>
+<p><small>蛋仔家族 · dtribe.cn</small></p>
+<script>
+fetch('status.json?t='+Date.now()).then(r=>r.json()).then(d=>{
+  document.getElementById('list').innerHTML = d.results.map(x=>
+    `<li class="${x.ok?'ok':'bad'}">${x.name} — ${x.status} · ${x.ms}ms</li>`).join('')
+    + `<li><small>检查时间：${d.checked_at}</small></li>`;
+}).catch(e=>{document.getElementById('list').innerHTML='<li class="bad">读取 status.json 失败</li>'});
+</script></body></html>
