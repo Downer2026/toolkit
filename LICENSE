@@ -1,38 +1,123 @@
-## MITNC License (MIT + Non-Commercial Restriction) v1.0
+MIT + No Capture License (MITNC-1.1)
+SPDX-License-Identifier: LicenseRef-MITNC-1.1
+Source-Available License (Not OSI Open Source)
 
-Copyright (c) 2026 Yuleague Software Studio  
-乐盟软件工作室  
-Yuleague Software Studio · Since 2026 ChongQing  
+Copyright (c) 2026 Yuleague Software Studio
+乐盟软件工作室 · Yuleague Software Studio · Since 2026 ChongQing
 Email: Mifon@yuleague.cn or dtar@dtribe.cn
-
 Author(s): 蛋挞（Dtar）
+License source: https://github.com/the-shop/mitnc (MITNC-1.1)
 
-Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software for **Non-Commercial Purposes only**, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+Subject to the exclusions and conditions below (including Section 2(e)),
+permission is hereby granted, free of charge, to any person or entity
+other than an Excluded Party obtaining a copy of this software, source
+code, research, prose, documentation, benchmarks, datasets, weights,
+configurations, and associated files (the "Work"), to use, copy, modify,
+merge, publish, distribute, sublicense, and/or sell the Work.
 
-1. The above copyright notice, this permission notice, and the non-commercial restriction shall be included in all copies or substantial portions of the Software.
-2. **Non-Commercial Purpose** means use solely for personal learning, personal projects, research, evaluation, experimentation, internal evaluation/testing that is not part of production business operations, AI model training/evaluation for non-commercial purposes, or non-profit/charitable purposes, and not for any direct or indirect commercial advantage or monetary compensation.
-3. **Commercial Use** includes, without limitation, use in or for a product or service offered for a fee, use to generate revenue, use in production business operations, paid development or consulting deliverables, sublicensing or selling the Software, commercial AI training, or any other use primarily intended for commercial gain. Commercial Use requires prior written permission or a separate commercial license from Yuleague Software Studio.
-4. Modified versions must retain this license and clearly indicate that changes were made; they may be distributed only for Non-Commercial Purposes under the same restrictions.
-5. This license does not grant permission to use the trade names, trademarks, service marks, or logos of Yuleague Software Studio, except as required for reasonable attribution.
+1. NOTICE, CMI, AND FLOW-DOWN. Every copy or substantial portion of the
+Work must keep the above copyright notice, this entire license (including
+Sections 1 and 2), the SPDX identifier, and any attribution or
+rights-management identifier the author links to this license. Where
+protected as copyright management information (17 U.S.C. § 1202(c)) or
+electronic rights-management information, none of it may be removed or
+altered in copying, scraping, ingestion, or distribution. "Covered
+Artifact" means the Work, any substantial portion or direct modification
+of it, and any dataset, synthetic training corpus, benchmark, or
+fine-tuned weights incorporating or derived from it (not independent
+third-party material or unrelated end-user apps in ordinary commerce).
+Redistributed or sublicensed Covered Artifacts remain subject to this
+license. Grants under this license to Excluded Parties are void.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+2. NO CAPTURE EXCLUSION AND RESERVATION OF RIGHTS. This Section limits the
+grant. All text and data mining rights are expressly reserved (including
+EU Directive 2019/790 Art. 4(3) and equivalent laws worldwide) and
+licensed only to non-Excluded parties, except as non-waivable law
+requires. No copyright, patent, database, or other right is granted to an
+Excluded Party, absent written terms with the copyright holder.
+(a) Excluded Party. Any public or private entity whose Controlled Group
+trains, post-trains, or commissions a general-purpose or foundation AI
+model on publicly available third-party works (directly or via base models
+or synthetic data) and, for that model, its family, or successors:
+(i) Asymmetric Research Restriction: offers a public model that blocks or
+materially degrades lawful scientific, software, defensive security, or
+AI/ML research (including pretraining, architecture, tokenizer, optimizer,
+or scaling) by policy, classifier, or capability cap, while keeping an
+internal or privileged model free of that restriction or cap; or
+(ii) Asymmetric VIP Gating: externally offers or deploys a general-purpose
+frontier model or capability tier to an invitation-only, discretionarily
+vetted, government-selected, or exclusive partner group, but withholds
+substantially equivalent capabilities from the public on practically
+obtainable, non-discriminatory published terms ("Public Terms").
+"Controlled Group" means the entity, its predecessors, assignors,
+successors and assigns, any entity controlling, controlled by, or under
+common control with it (by majority voting ownership or power to direct
+management or policies), and any coordinating joint venture or funded
+proxy. Excluded Parties also include (A) officers, directors, employees,
+contractors, and agents, solely while acting for such a Controlled Group;
+and (B) any third-party cloud distributor, marketplace, or hosting
+intermediary, solely while and to the extent it hosts, fine-tunes,
+evaluates, operates, or commercially distributes a model or service whose
+restriction or gating triggers Section 2(a)(i) or 2(a)(ii) for an Excluded
+Party, or supplies it training or evaluation data (never its unrelated
+products, open-source teams, or non-Excluded customer workloads).
+(b) Safe Harbors. Conduct as to a model does not trigger Section 2(a) if
+the Controlled Group (i) publicly releases unrestricted weights of the
+uncapped or gated model (or a substantially equivalent one) for public use
+and research. Nor is an entity excluded solely for: (ii) narrow safeguards
+strictly against unlawful acts, CSAM, non-consensual intimate imagery,
+CBRN weapons, or unauthorized active cyberattacks or malware, never as a
+pretext for Section 2(a) conduct; (iii) mandatory sanctions, export
+controls, or binding law; (iv) one non-commercial pre-release testing,
+red-teaming, or rollout window of up to 90 consecutive days from earliest
+external access across a model family, not reset by renaming or
+relaunching, after which the model goes generally available, open-weight,
+or is permanently withdrawn; (v) for Section 2(a)(ii) only, strictly
+internal models, non-commercial academic peer-review checkpoints up to 180
+days before publication, bespoke single-client vertical models trained
+predominantly on that client's proprietary data, or narrow single-domain
+defensive cyber or bio vetting programs, while the Controlled Group's
+general-purpose frontier models stay available on Public Terms; or (vi)
+Public Terms pricing, usage quotas, or objective capacity waitlists.
+(c) Excluded Uses. All reservable rights are reserved against any Excluded
+Party, and any crawler, pipeline, harness, model, or service run by or for
+one, to access, copy, scrape, ingest, train, post-train, reinforce,
+distill, evaluate, benchmark, generate synthetic data from, modify,
+distribute, or use any Covered Artifact for any purpose ("Excluded Uses").
+(d) No Pass-Through; Independent Users; Good Faith. No licensee or data
+intermediary may sublicense, transfer, sell, curate, or knowingly supply a
+Covered Artifact for use by an Excluded Party; mere public hosting is not
+a breach. Notwithstanding any other provision of this license, an
+independent non-Excluded licensee may send any Covered Artifact to any
+third-party AI service for its own non-Excluded purposes, and that service
+may only perform ephemeral session-scoped inference, transient prompt
+caching, and legally required security and abuse logging strictly for that
+licensee (transient tokenized caches need not retain notices). No right is
+granted to that service, including via its terms of service, to retain it
+beyond that scope or for any other Excluded Use. Non-Excluded licensees
+are not in breach for good-faith dealings with a party not publicly
+announced as an Excluded Party, absent actual knowledge or written notice.
+(e) Status Flip, Exit Ramp, Termination, Severability. On becoming an
+Excluded Party, an entity's rights end immediately and prospectively: no
+rights in later versions and no new or continuing Excluded Use on any
+copy, though its earlier compliant artifacts do not retroactively
+infringe. It and every member of its Controlled Group, including
+later-formed ones, stay excluded (within any Section 2(a)(A)-(B) limit)
+until 30 consecutive days of publicly verifiable cure of all triggering
+conduct (e.g., satisfying Section 2(b)(i)); a Section 2(a)(B) intermediary
+is cured 30 consecutive days after ceasing the covered activity, or when
+its principal completes its cure; prospective rights then resume
+automatically, without excusing prior infringement or overriding an
+uncured breach termination. Any breach of Section 1 or 2 ends the
+breaching party's rights; a non-Excluded licensee curing an unintentional
+breach within 30 days of written notice is reinstated. Compliant
+downstream recipients are unaffected. If any term is unenforceable, the
+rest survives and no right passes to any Excluded Party, as far as lawful.
 
----
-
-## MITNC 许可证（MIT 基础 + 非商业限制）v1.0
-
-版权所有 (c) 2026 乐盟软件工作室  
-Yuleague Software Studio · Since 2026 ChongQing  
-邮箱：Mifon@yuleague.cn 或 dtar@dtribe.cn
-
-作者署名：蛋挞（Dtar）
-
-特此免费授予任何获得本软件及关联文档文件（“本软件”）副本的人，以**非商业目的**使用、复制、修改、合并、发布、分发、再许可和/或销售本软件及关联文档的权利，但须遵守以下条件：
-
-1. 上述版权声明、本许可声明及非商业限制，须包含在本软件的所有副本或重要部分中。
-2. **非商业目的**仅指：个人学习、个人项目、研究、评估、实验、不属于生产经营环节的企业内部评估/测试、非商业用途的 AI 模型训练/评估，或非盈利/公益用途；不得用于直接或间接的商业利益或金钱报酬。
-3. **商业使用**包括但不限于：用于收费产品/服务、用于产生收入、用于生产经营、收费开发/咨询交付、再许可或销售本软件、商业用途的 AI 训练，以及任何以商业获利为主要目的的使用。商业使用须事先取得乐盟软件工作室的书面许可，或另行签署商业授权协议。
-4. 修改后的版本须保留本许可证，并清楚标明已做修改；修改版本仅可在相同非商业限制下分发。
-5. 本许可证不授予使用乐盟软件工作室的商号、商标、服务标记或标识的权利，用于合理署名除外。
-
-本软件按“现状”提供，不附带任何明示或暗示的担保，包括但不限于对适销性、特定用途适用性和非侵权的担保。在任何情况下，作者或版权持有人均不对因本软件或本软件的使用或其他交易而产生的任何索赔、损害或其他责任负责，无论是在合同诉讼、侵权行为还是其他诉讼中。
+3. DISCLAIMER. THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN
+NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM,
+DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR
+OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE WORK OR THE USE
+OR OTHER DEALINGS IN THE WORK.
